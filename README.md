@@ -2,40 +2,39 @@
   <img src="./assets/banner.svg" alt="Awesome Working Capital & Cash Management Banner" width="100%" />
 </p>
 
-# Awesome Working Capital & Cash Management
+# 💰 Awesome Working Capital & Cash Management
 
-**Curated Directory of Corporate Treasury Management Systems (TMS), Liquidity Forecasting SaaS Platforms & Self-Hosted Open-Source Financial Software**
+**🏦 Curated Directory of Corporate Treasury Management Systems (TMS), Liquidity Forecasting SaaS Platforms & Self-Hosted Open-Source Financial Software**
 
-*Cash Positioning • 13-Week Liquidity Forecasting • Accounts Receivable & Payable Automation • Supply Chain Finance • Programmable Financial Ledgers*
+*💵 Cash Positioning • 📈 13-Week Liquidity Forecasting • 🧾 Accounts Receivable & Payable Automation • 🔗 Supply Chain Finance • 📒 Programmable Financial Ledgers*
 
-**Last updated: December 2026**
+**🗓️ Last updated: December 2026**
 
 This repository curates the leading **enterprise SaaS platforms** and **open-source GitHub projects** for **Working Capital Optimization, Corporate Cash Management, and Treasury Operations**. Whether you are a CFO, corporate treasurer, FP&A analyst, or fintech engineer, these solutions enable real-time multi-bank cash visibility, automated 13-week cash flow forecasting, foreign exchange (FX) risk hedging, dynamic discounting, supply chain finance (SCF), and deterministic accounts payable/receivable workflows.
 
-**Featured Enterprise Vendors:** SAP Working Capital Management, Coupa Treasury, HighRadius, Kyriba, GTreasury, C2FO, Taulia, Trovata, PrimeRevenue, and Tesorio—benchmarked by company valuation/revenue, starting pricing, and free-tier or trial terms.
+- **🏢 Featured Enterprise Vendors:** SAP Working Capital Management, Coupa Treasury, HighRadius, Kyriba, GTreasury, C2FO, Taulia, Trovata, PrimeRevenue, and Tesorio—benchmarked by company valuation/revenue, starting pricing, and free-tier or trial terms.
+- **🔓 Open-Source & Self-Hosted Focus:** Includes 34 open-source ERP, double-entry accounting, programmable ledger, cash-flow modeling, and AI-assisted AP/AR automation repositories ranked by live GitHub star count—empowering finance and engineering teams to deploy transparent, vendor-neutral financial infrastructure without per-seat lock-in.
 
-**Open-Source & Self-Hosted Focus:** Includes 34+ open-source ERP, double-entry accounting, programmable ledger, cash-flow modeling, and AI-assisted AP/AR automation repositories ranked by live GitHub star count—empowering finance and engineering teams to deploy transparent, vendor-neutral financial infrastructure without per-seat lock-in.
+> ✨ **Contributions are welcome!** [Open a pull request](#-how-to-contribute) to suggest new treasury, cash-flow, or working capital tools.
 
-> Contributions are welcome! [Open a pull request](#how-to-contribute) to suggest new treasury, cash-flow, or working capital tools.
+## 📋 Table of Contents
 
-## Table of Contents
+- 📊 [Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- 🌐 [Enterprise SaaS & Hosted Platforms](#-enterprise-saas--hosted-platforms)
+- 💻 [Open-Source GitHub Projects](#-open-source-github-projects)
+- 🧭 [Working Capital Stack & Selection Guide](#-working-capital-stack--selection-guide)
+- ❓ [Frequently Asked Questions (FAQ)](#-frequently-asked-questions-faq)
+- 🤝 [How to Contribute](#-how-to-contribute)
+- 📌 [Disclaimer](#-disclaimer)
 
-- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
-- [Enterprise SaaS & Hosted Platforms](#enterprise-saas--hosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [Working Capital Stack & Selection Guide](#working-capital-stack--selection-guide)
-- [Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+## 📊 Sector Overview & Market Dynamics
 
-## Sector Overview & Market Dynamics
+- **📈 Estimated Market Size:** The global **Working Capital Management & Optimization** software market is valued at approximately **$4.8 billion–$5.2+ billion (2025–2026)**, growing at roughly **10.4% CAGR**, alongside a **$5.1 billion–$7.0 billion** global **Treasury & Risk Management (TRM)** software market (**~6%–10% CAGR**).
+- **⚖️ Market Structure (Concentration vs. Fragmentation):** Rather than a single winner-take-all monopoly, the ecosystem is **concentrated at the enterprise core and moderately fragmented across mid-market workflows**. Multinational treasury and working capital programs remain concentrated among ERP giants (SAP, Oracle) and scaled category leaders (Kyriba, HighRadius, Coupa, Taulia, C2FO) due to multi-bank connectivity and compliance moats, whereas API-first cash forecasting, AR/AP automation, and vertical supply chain finance remain fragmented with specialized SaaS challengers and self-hosted open-source alternatives.
 
-- **Estimated Market Size:** The global **Working Capital Management & Optimization** software market is valued at approximately **$4.8 billion–$5.2+ billion (2025–2026)**, growing at roughly **10.4% CAGR**, alongside a **$5.1 billion–$7.0 billion** global **Treasury & Risk Management (TRM)** software market (**~6%–10% CAGR**).
-- **Market Structure (Concentration vs. Fragmentation):** Rather than a single winner-take-all monopoly, the ecosystem is **concentrated at the enterprise core and moderately fragmented across mid-market workflows**. Multinational treasury and working capital programs remain concentrated among ERP giants (SAP, Oracle) and scaled category leaders (Kyriba, HighRadius, Coupa, Taulia, C2FO) due to multi-bank connectivity and compliance moats, whereas API-first cash forecasting, AR/AP automation, and vertical supply chain finance remain fragmented with specialized SaaS challengers and self-hosted open-source alternatives.
+## 🌐 Enterprise SaaS & Hosted Platforms
 
-## Enterprise SaaS & Hosted Platforms
-
-| Platform | Company Size (Valuation / Revenue) | Overview & Core Capabilities | Starting Pricing | Free Tier / Trial Limit |
+| 🏢 Platform | 📈 Company Size (Valuation / Revenue) | 🧩 Overview & Core Capabilities | 💳 Starting Pricing | 🎁 Free Tier / Trial Limit |
 | :--- | :--- | :--- | :--- | :--- |
 | **[SAP Working Capital Management](https://www.sap.com/)** | **~$282B** market cap / **~$44.2B** FY25 revenue (€36.8B) | Enterprise treasury & working capital suite integrated with SAP S/4HANA for cash positioning, liquidity forecasting, bank relationship management, and analytics. | **$295/user/mo** (SAP S/4HANA Finance Base, 15-user min = ~$4,425/mo; Premium **$403/user/mo**). | **0-day standalone S/4HANA trial** (14–30 day partner sandbox demo on qualification); **SAP BTP Free Tier** (indefinite sandbox for extensions) & **90-day BTP trial**. |
 | **[Coupa Treasury](https://www.coupa.com/)** | **~$8.0B** buyout valuation (Thoma Bravo) / **~$800M+** est. revenue | Treasury module in Coupa Business Spend Management integrating cash management, payments, and working capital with procurement and payables. | **~$2,500/mo ($30,000/yr)** baseline entry; typical mid-market/enterprise contracts **$50,000–$200,000+/yr** (+ 50–100% 1st-yr implementation). | **0-day self-serve free trial** & no free-forever plan; sales-qualified guided sandbox demo only. |
@@ -50,9 +49,9 @@ This repository curates the leading **enterprise SaaS platforms** and **open-sou
 
 
 
-## Open-Source GitHub Projects
+## 💻 Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending). Each badge links directly to the repository's stargazers page.
+⭐ Sorted by GitHub star count (descending). Each badge links directly to the repository's stargazers page.
 
 - **[Odoo](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Comprehensive open-source ERP suite with double-entry accounting, multi-bank synchronization, automated reconciliation, accounts receivable/payable, and cash-flow reporting.
@@ -156,48 +155,46 @@ Sorted by GitHub star count (descending). Each badge links directly to the repos
 - **[Trade Vault](https://github.com/MAVUNDL/Trade-Vault-Banking-System)** [![GitHub stars](https://img.shields.io/github/stars/MAVUNDL/Trade-Vault-Banking-System?style=social&color=white)](https://github.com/MAVUNDL/Trade-Vault-Banking-System/stargazers)  
   P2P supply chain finance platform with shadow ledger pattern where investors fund corporate shipments in real-time; features double-entry accounting, atomic transactions, JWT security, and Next.js dashboard.
 
-**Frameworks for building custom systems**: Combine **ERPNext**, **Odoo**, or **Bigcapital** for full-stack AR/AP and general ledger workflows, **TigerBeetle** or **Formance Ledger** for high-throughput programmable treasury ledgers, **Treasury for Claude Code** for agent-driven 13-week cash forecasting on PostgreSQL, **ftern** for driver-based three-statement modeling, **Trade Vault** for shadow-ledger supply chain finance, and **Ledgerloop** or **Ledgic** for deterministic AP automation.
+🧰 **Frameworks for building custom systems**: Combine **ERPNext**, **Odoo**, or **Bigcapital** for full-stack AR/AP and general ledger workflows, **TigerBeetle** or **Formance Ledger** for high-throughput programmable treasury ledgers, **Treasury for Claude Code** for agent-driven 13-week cash forecasting on PostgreSQL, **ftern** for driver-based three-statement modeling, **Trade Vault** for shadow-ledger supply chain finance, and **Ledgerloop** or **Ledgic** for deterministic AP automation.
 
+## 🧭 Working Capital Stack & Selection Guide
 
+Building an effective treasury and working capital stack requires matching software capabilities to your **Cash Conversion Cycle (`CCC = DIO + DSO − DPO`)**:
 
-## Working Capital Stack & Selection Guide
+- **🏦 Multi-Bank Cash Positioning & Liquidity Forecasting:** Enterprise teams commonly choose **Kyriba**, **GTreasury**, **SAP**, or **Trovata** for API/SWIFT bank feeds; open-source builders can pair **Treasury for Claude Code** (13-week PostgreSQL forecasts) with **ftern** (three-statement driver models) or **PyCaMa**.
+- **🧾 Accounts Receivable (AR) & Collections Acceleration:** SaaS leaders like **HighRadius** and **Tesorio** automate dunning and cash application; self-hosted alternatives include **Odoo**, **ERPNext**, **Invoice Ninja**, **Akaunting**, **Crater**, and **Summit**.
+- **💳 Accounts Payable (AP) & Supply Chain Finance (SCF):** **Taulia**, **C2FO**, and **PrimeRevenue** optimize Days Payable Outstanding (DPO) and early-payment discounting; open-source projects such as **Ledgerloop**, **Ledgic**, **ClearLedger-AP**, and **Trade Vault** provide deterministic 3-way matching and P2P SCF ledgers.
+- **⚡ High-Throughput Core Ledgers:** Fintech and embedded-treasury teams can build on **TigerBeetle** or **Formance Ledger** for double-entry accounting guarantees and real-time multi-currency balances.
 
-Building an effective treasury and working capital stack requires matching software capabilities to your **Cash Conversion Cycle (CCC = DIO + DSO − DPO)**:
+## ❓ Frequently Asked Questions (FAQ)
 
-- **Multi-Bank Cash Positioning & Liquidity Forecasting:** Enterprise teams commonly choose **Kyriba**, **GTreasury**, **SAP**, or **Trovata** for API/SWIFT bank feeds; open-source builders can pair **Treasury for Claude Code** (13-week PostgreSQL forecasts) with **ftern** (three-statement driver models) or **PyCaMa**.
-- **Accounts Receivable (AR) & Collections Acceleration:** SaaS leaders like **HighRadius** and **Tesorio** automate dunning and cash application; self-hosted alternatives include **Odoo**, **ERPNext**, **Invoice Ninja**, **Akaunting**, **Crater**, and **Summit**.
-- **Accounts Payable (AP) & Supply Chain Finance (SCF):** **Taulia**, **C2FO**, and **PrimeRevenue** optimize Days Payable Outstanding (DPO) and early-payment discounting; open-source projects such as **Ledgerloop**, **Ledgic**, **ClearLedger-AP**, and **Trade Vault** provide deterministic 3-way matching and P2P SCF ledgers.
-- **High-Throughput Core Ledgers:** Fintech and embedded-treasury teams can build on **TigerBeetle** or **Formance Ledger** for double-entry accounting guarantees and real-time multi-currency balances.
-
-## Frequently Asked Questions (FAQ)
-
-### What is the difference between a Treasury Management System (TMS) and Working Capital Management software?
+### 💡 What is the difference between a Treasury Management System (TMS) and Working Capital Management software?
 A **Treasury Management System (TMS)** focuses on multi-bank cash visibility, liquidity forecasting, debt/investment tracking, FX hedging, and payment hubs, whereas **Working Capital Management (WCM)** software focuses on optimizing operational cash tied up in **Accounts Receivable (DSO)**, **Accounts Payable (DPO)**, and **Inventory (DIO)** through AR/AP automation, dynamic discounting, and supply chain finance.
 
-### Do enterprise working capital SaaS platforms offer a free tier or self-serve free trial?
+### 🆓 Do enterprise working capital SaaS platforms offer a free tier or self-serve free trial?
 Most enterprise TMS and AR/AP SaaS vendors (**Kyriba**, **Coupa Treasury**, **GTreasury**, **Trovata**, **Tesorio**, **HighRadius**) require sales-qualified demos with **0-day self-serve trials**, though supply chain finance networks (**C2FO**, **Taulia**, **PrimeRevenue**) offer **free-forever supplier portals** and SAP provides an **SAP BTP Free Tier** for extension sandboxes.
 
-### Which open-source projects are best for self-hosted corporate cash management?
+### 🛠️ Which open-source projects are best for self-hosted corporate cash management?
 For complete ERP and AR/AP workflows, **Odoo**, **ERPNext**, and **Bigcapital** lead in ecosystem maturity; for developer-first double-entry ledgers, **TigerBeetle** and **Formance Ledger** stand out; and for modern AI-assisted cash forecasting and AP automation, **Midday**, **dubbl**, **ftern**, **Ledgerloop**, and **Ledgic** offer active codebases.
 
-## How to Contribute
+## 🤝 How to Contribute
 
-1. Fork this repository on GitHub.
-2. Add or update entries in `README.md` following the existing table or bullet format.
-3. Include the official URL, accurate pricing/valuation or GitHub repository link, and a factual 1–2 sentence summary.
-4. Submit a pull request explaining your addition.
+1. 🍴 Fork this repository on GitHub.
+2. ✍️ Add or update entries in `README.md` following the existing table or bullet format.
+3. 🔗 Include the official URL, accurate pricing/valuation or GitHub repository link, and a factual 1–2 sentence summary.
+4. 🚀 Submit a pull request explaining your addition.
 
-Star this repository if it helps your finance or engineering team!
+⭐ **Star this repository if it helps your finance or engineering team!**
 
-## Disclaimer
+## 📌 Disclaimer
 
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-- Working capital and treasury tools handle sensitive financial data; self-hosted solutions require proper access controls, encryption, audit logging, and backup procedures.
-- Open-source accounting projects vary significantly in maturity: **BrassLedger** is explicitly in pre-release and not recommended for live production use without thorough testing. **Treasury for Claude Code** is designed for a specific use case (ANZ multi-entity groups) and may require customization for other jurisdictions.
-- SaaS platforms listed have their own pricing, data residency, and security certifications—verify current terms and compliance attestations before deployment.
-- This list does not constitute financial or treasury advice; evaluate tools against your organization's specific regulatory and operational requirements.
+- 📝 This is a **community-curated** list — not exhaustive and not an endorsement.
+- 🔒 Working capital and treasury tools handle sensitive financial data; self-hosted solutions require proper access controls, encryption, audit logging, and backup procedures.
+- 🧪 Open-source accounting projects vary significantly in maturity: **BrassLedger** is explicitly in pre-release and not recommended for live production use without thorough testing. **Treasury for Claude Code** is designed for a specific use case (ANZ multi-entity groups) and may require customization for other jurisdictions.
+- 📜 SaaS platforms listed have their own pricing, data residency, and security certifications—verify current terms and compliance attestations before deployment.
+- ⚖️ This list does not constitute financial or treasury advice; evaluate tools against your organization's specific regulatory and operational requirements.
 
 ---
 
-**Made for CFOs, corporate treasurers, FP&A analysts, finance teams, and developers building transparent, self-hostable working capital & cash management systems.**  
-Let's make corporate treasury, liquidity forecasting, and cash management more open, auditable, and accessible.
+**💼 Made for CFOs, corporate treasurers, FP&A analysts, finance teams, and developers building transparent, self-hostable working capital & cash management systems.**  
+🚀 Let's make corporate treasury, liquidity forecasting, and cash management more open, auditable, and accessible.
