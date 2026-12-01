@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/banner.svg" alt="Awesome Working Capital & Cash Management Banner" width="100%" />
+</p>
+
 # Awesome Working Capital & Cash Management
 
 **Curated Directory of Corporate Treasury Management Systems (TMS), Liquidity Forecasting SaaS Platforms & Self-Hosted Open-Source Financial Software**
