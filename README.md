@@ -35,6 +35,7 @@ This repository curates the leading **enterprise SaaS platforms** and **open-sou
 - 🧭 [Working Capital Stack & Selection Guide](#-working-capital-stack--selection-guide)
 - ❓ [Frequently Asked Questions (FAQ)](#-frequently-asked-questions-faq)
 - 🤝 [How to Contribute](#-how-to-contribute)
+- 🌟 [Star History](#-star-history)
 - 📌 [Disclaimer](#-disclaimer)
 
 ## 📊 Sector Overview & Market Dynamics
@@ -195,6 +196,11 @@ For complete ERP and AR/AP workflows, **Odoo**, **ERPNext**, and **Bigcapital** 
 4. 🚀 Submit a pull request explaining your addition.
 
 ⭐ **Star this repository if it helps your finance or engineering team!**
+
+## 🌟 Star History
+
+<!-- [![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Working-Capital-Cash-Management&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Working-Capital-Cash-Management&type=date&legend=top-left) -->
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Working-Capital-Cash-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Working-Capital-Cash-Management&type=date&legend=top-left)
 
 ## 📌 Disclaimer
 
