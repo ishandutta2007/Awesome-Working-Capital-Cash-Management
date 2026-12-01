@@ -35,8 +35,9 @@ This repository curates the leading **enterprise SaaS platforms** and **open-sou
 - 🧭 [Working Capital Stack & Selection Guide](#-working-capital-stack--selection-guide)
 - ❓ [Frequently Asked Questions (FAQ)](#-frequently-asked-questions-faq)
 - 🤝 [How to Contribute](#-how-to-contribute)
-- 🌟 [Star History](#-star-history)
 - 📌 [Disclaimer](#-disclaimer)
+- 🌟 [Star History](#-star-history)
+- 💖 [Support](#-support)
 
 ## 📊 Sector Overview & Market Dynamics
 
@@ -197,11 +198,6 @@ For complete ERP and AR/AP workflows, **Odoo**, **ERPNext**, and **Bigcapital** 
 
 ⭐ **Star this repository if it helps your finance or engineering team!**
 
-## 🌟 Star History
-
-<!-- [![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Working-Capital-Cash-Management&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Working-Capital-Cash-Management&type=date&legend=top-left) -->
-[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Working-Capital-Cash-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Working-Capital-Cash-Management&type=date&legend=top-left)
-
 ## 📌 Disclaimer
 
 - 📝 This is a **community-curated** list — not exhaustive and not an endorsement.
@@ -209,6 +205,23 @@ For complete ERP and AR/AP workflows, **Odoo**, **ERPNext**, and **Bigcapital** 
 - 🧪 Open-source accounting projects vary significantly in maturity: **BrassLedger** is explicitly in pre-release and not recommended for live production use without thorough testing. **Treasury for Claude Code** is designed for a specific use case (ANZ multi-entity groups) and may require customization for other jurisdictions.
 - 📜 SaaS platforms listed have their own pricing, data residency, and security certifications—verify current terms and compliance attestations before deployment.
 - ⚖️ This list does not constitute financial or treasury advice; evaluate tools against your organization's specific regulatory and operational requirements.
+
+## 🌟 Star History
+
+<!-- [![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Working-Capital-Cash-Management&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Working-Capital-Cash-Management&type=date&legend=top-left) -->
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Working-Capital-Cash-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Working-Capital-Cash-Management&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Working Capital & Cash Management**! 🙏 Maintaining curated benchmarks across enterprise treasury SaaS platforms and open-source financial software takes ongoing research and verification.
+
+If you found this repository useful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new tools and pricing updates
+- 📣 **Share** it with your CFO, treasury team, FP&A colleagues, and open-source finance community
+- ☕ **[Buy me a coffee via GitHub Sponsors](https://github.com/sponsors/isaandutta2007)** to support ongoing curation and maintenance
+
+[![Sponsor](https://img.shields.io/badge/☕_Buy_Me_a_Coffee-Sponsor_Dashboard-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/isaandutta2007)
 
 ---
 
