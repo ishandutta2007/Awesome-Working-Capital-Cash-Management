@@ -4,6 +4,15 @@
 
 # 💰 Awesome Working Capital & Cash Management
 
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Working-Capital-Cash-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Working-Capital-Cash-Management?style=flat-square&color=gold" alt="GitHub stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Working-Capital-Cash-Management/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Working-Capital-Cash-Management?style=flat-square&color=blue" alt="GitHub forks" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Working-Capital-Cash-Management?style=flat-square&color=green" alt="License" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Working-Capital-Cash-Management/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Working-Capital-Cash-Management/commits/main"><img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Working-Capital-Cash-Management?style=flat-square&color=teal" alt="Last Commit" /></a>
+</p>
+
 **🏦 Curated Directory of Corporate Treasury Management Systems (TMS), Liquidity Forecasting SaaS Platforms & Self-Hosted Open-Source Financial Software**
 
 *💵 Cash Positioning • 📈 13-Week Liquidity Forecasting • 🧾 Accounts Receivable & Payable Automation • 🔗 Supply Chain Finance • 📒 Programmable Financial Ledgers*
