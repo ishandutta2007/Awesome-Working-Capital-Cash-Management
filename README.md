@@ -11,6 +11,7 @@
   <a href="./LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Working-Capital-Cash-Management?style=flat-square&color=green" alt="License" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Working-Capital-Cash-Management/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Working-Capital-Cash-Management/commits/main"><img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Working-Capital-Cash-Management?style=flat-square&color=teal" alt="Last Commit" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 **🏦 Curated Directory of Corporate Treasury Management Systems (TMS), Liquidity Forecasting SaaS Platforms & Self-Hosted Open-Source Financial Software**
