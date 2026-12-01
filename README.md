@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[SAP Working Capital Management](https://www.sap.com/)**  
-
-  Enterprise-grade treasury and working capital suite integrated with SAP S/4HANA, covering cash positioning, liquidity forecasting, bank relationship management, and working capital analytics.
-
-
-
-- **[Kyriba](https://www.kyriba.com/)**  
-
-  Cloud treasury management platform serving 2,500+ organizations; covers cash visibility, payments, FX risk, bank connectivity, and working capital optimization with AI-driven forecasting.
-
-
-
-- **[Trovata](https://www.trovata.io/)**  
-
-  Modern treasury and cash management platform with direct bank API connectivity, automated cash reporting, multi-bank cash positioning, and forecasting designed for high-growth companies.
-
-
-
-- **[HighRadius](https://www.highradius.com/)**  
-
-  Autonomous finance platform focused on order-to-cash and treasury management, with AI-powered receivables, collections, cash application, and cash forecasting capabilities.
-
-
-
-- **[Taulia](https://taulia.com/)**  
-
-  Supply chain finance and working capital management platform (SAP company) connecting buyers and suppliers for early payment programs, dynamic discounting, and receivables finance.
-
-
-
-- **[C2FO](https://c2fo.com/)**  
-
-  Working capital marketplace connecting suppliers seeking early payment with buyers and investors willing to fund at competitive rates; over $300B in cumulative funding volume.
-
-
-
-- **[GTreasury](https://www.gtreasury.com/)**  
-
-  Cloud treasury management system for cash visibility, risk management, payments, and hedge accounting; serves corporations across North America, EMEA, and APAC.
-
-
-
-- **[Coupa Treasury](https://www.coupa.com/)**  
-
-  Treasury module within the Coupa Business Spend Management platform, integrating cash management, payments, and working capital optimization with procurement and payables.
-
-
-
-- **[PrimeRevenue](https://primerevenue.com/)**  
-
-  Supply chain finance platform enabling buyers to offer early payment to suppliers through a multi-funding source model; processes billions in annual volume.
-
-
-
-- **[Tesorio](https://www.tesorio.com/)**  
-
-  AI-powered cash flow performance platform for finance teams, with automated cash forecasting, collections acceleration, and working capital analytics.
+| Platform | Overview & Core Capabilities | Starting Pricing | Free Tier / Trial Limit |
+| :--- | :--- | :--- | :--- |
+| **[SAP Working Capital Management](https://www.sap.com/)** | Enterprise treasury & working capital suite integrated with SAP S/4HANA for cash positioning, liquidity forecasting, bank relationship management, and analytics. | **$295/user/mo** (SAP S/4HANA Finance Base, 15-user min = ~$4,425/mo; Premium **$403/user/mo**). | **0-day standalone S/4HANA trial** (14–30 day partner sandbox demo on qualification); **SAP BTP Free Tier** (indefinite sandbox for extensions) & **90-day BTP trial**. |
+| **[Kyriba](https://www.kyriba.com/)** | Cloud treasury management platform serving 2,500+ organizations; covers cash visibility, payments hub, FX risk, bank connectivity, and AI forecasting. | **~$24,000–$50,000/yr** narrow entry scope; typical mid-market **$50,000–$150,000/yr** (+ $50k–$150k setup); full enterprise **$350,000–$1M+/yr**. | **0-day self-serve free trial** & no free-forever plan; live custom sandbox walkthrough via enterprise sales qualification only. |
+| **[Trovata](https://www.trovata.io/)** | Modern treasury and cash management platform with direct open-banking APIs, multi-bank cash positioning, transaction tagging, and ML cash forecasting. | **$24,000/yr** published base plan (includes 1 managed bank API connection, up to 100 accounts, 1M transactions, and 10 users). | **0-day self-serve free trial** & no free-forever plan; personalized bank-data demo via sales team only. |
+| **[HighRadius](https://www.highradius.com/)** | Autonomous finance platform focused on order-to-cash and treasury management with AI receivables, collections, cash application, and cash forecasting. | **~$50,000/yr** mid-market entry (enterprise **$150,000–$300,000+/yr**); outcome-based option: **$0 until go-live**, then % share of realized P&L gains. | **0-day self-serve free trial** & no free-forever plan; **$0 subscription/implementation pre-go-live** on outcome-based contracts; custom ERP demo only. |
+| **[Taulia](https://taulia.com/)** | Supply chain finance and working capital platform (SAP subsidiary) connecting buyers and suppliers for early payment, dynamic discounting, and AR finance. | **$0 for suppliers** on portal; buyer enterprise programs start around **~$30,000–$50,000+/yr** subscription + multi-funder **SOFR + bps** financing spread. | **Free forever for suppliers** (unlimited e-invoicing, invoice tracking, & payment status; discount fee only on early pay); **0-day buyer trial** (custom ERP pilot). |
+| **[C2FO](https://c2fo.com/)** | Working capital marketplace connecting suppliers seeking early payment with buyers and funders ("Name Your Rate"); $500B+ cumulative funding volume. | **$0 subscription for suppliers** (pay-per-accelerated-invoice discount); buyer programs priced via custom early-pay volume clearing fee (% / bps). | **Free forever for suppliers** (unlimited invoice viewing & early-payment bidding; fee only on settled early payments); **0-day buyer trial** (custom onboarding). |
+| **[GTreasury](https://www.gtreasury.com/)** | Cloud treasury management system for cash visibility, risk management, global payments, and hedge accounting across North America, EMEA, and APAC. | **~$50,000/yr** enterprise entry TMS (scales up to **$500,000+/yr** based on bank connections, legal entities, and GSmart AI/risk modules). | **0-day self-serve free trial** & no free-forever plan; guided sales consultation & product walkthrough only. |
+| **[Coupa Treasury](https://www.coupa.com/)** | Treasury module in Coupa Business Spend Management integrating cash management, payments, and working capital with procurement and payables. | **~$2,500/mo ($30,000/yr)** baseline entry; typical mid-market/enterprise contracts **$50,000–$200,000+/yr** (+ 50–100% 1st-yr implementation). | **0-day self-serve free trial** & no free-forever plan; sales-qualified guided sandbox demo only. |
+| **[PrimeRevenue](https://primerevenue.com/)** | Multi-funder supply chain finance and AR platform enabling buyers to offer early payment via 100+ funding partners; $300B+ annual platform commerce. | **$0 portal fee for suppliers** (early-pay discount at **SOFR/EURIBOR + bps** spread); buyer enterprise SCF platform starts around **~$50,000+/yr** quoted by volume. | **Free forever SCiSupplier portal** for invited vendors (invoice status & tracking; fee only on early-pay trades); **0-day buyer trial** (analyst-scoped pilot). |
+| **[Tesorio](https://www.tesorio.com/)** | AI-powered cash flow performance and AR automation platform with automated cash forecasting, collections acceleration, and working capital analytics. | **$25,000–$40,000/yr** starting base/team tier (broader mid-market & enterprise **$30,000–$150,000+/yr** by transaction volume & ERP connectors). | **0-day self-serve free trial** & no free-forever plan; custom ERP-connected demo via sales consultation only. |
 
 
 
