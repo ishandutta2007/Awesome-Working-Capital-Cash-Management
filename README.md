@@ -30,7 +30,9 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## Table of Contents
 
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
+- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
+
+- [SaaS/Hosted Platforms](#saashosted-platforms)
 
 - [Open-Source GitHub Projects](#open-source-github-projects)
 
@@ -39,6 +41,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - [Disclaimer](#disclaimer)
 
 
+
+## Sector Overview & Market Dynamics
+
+- **Estimated Market Size:** The global **Working Capital Management & Optimization** software market is valued at approximately **$4.8 billion–$5.2+ billion (2025–2026)**, growing at roughly **10.4% CAGR**, alongside a **$5.1 billion–$7.0 billion** global **Treasury & Risk Management (TRM)** software market (**~6%–10% CAGR**).
+- **Market Structure (Concentration vs. Fragmentation):** Rather than a single winner-take-all monopoly, the ecosystem is **concentrated at the enterprise core and moderately fragmented across mid-market workflows**. Multinational treasury and working capital programs remain concentrated among ERP giants (SAP, Oracle) and scaled category leaders (Kyriba, HighRadius, Coupa, Taulia, C2FO) due to multi-bank connectivity and compliance moats, whereas API-first cash forecasting, AR/AP automation, and vertical supply chain finance remain fragmented with specialized SaaS challengers and self-hosted open-source alternatives.
 
 ## SaaS/Hosted Platforms
 
