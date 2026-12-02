@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Working-Capital-Cash-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Working-Capital-Cash-Management?style=flat-square&color=gold" alt="GitHub stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Working-Capital-Cash-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Working-Capital-Cash-Management?style=flat-square&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Working-Capital-Cash-Management/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Working-Capital-Cash-Management?style=flat-square&color=blue" alt="GitHub forks" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Working-Capital-Cash-Management?style=flat-square&color=green" alt="License" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Working-Capital-Cash-Management/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
@@ -23,7 +23,7 @@
 This repository curates the leading **enterprise SaaS platforms** and **open-source GitHub projects** for **Working Capital Optimization, Corporate Cash Management, and Treasury Operations**. Whether you are a CFO, corporate treasurer, FP&A analyst, or fintech engineer, these solutions enable real-time multi-bank cash visibility, automated 13-week cash flow forecasting, foreign exchange (FX) risk hedging, dynamic discounting, supply chain finance (SCF), and deterministic accounts payable/receivable workflows.
 
 - **🏢 Featured Enterprise Vendors:** SAP Working Capital Management, Coupa Treasury, HighRadius, Kyriba, GTreasury, C2FO, Taulia, Trovata, PrimeRevenue, and Tesorio—benchmarked by company valuation/revenue, starting pricing, and free-tier or trial terms.
-- **🔓 Open-Source & Self-Hosted Focus:** Includes 34 open-source ERP, double-entry accounting, programmable ledger, cash-flow modeling, and AI-assisted AP/AR automation repositories ranked by live GitHub star count—empowering finance and engineering teams to deploy transparent, vendor-neutral financial infrastructure without per-seat lock-in.
+- **🔓 Open-Source & Self-Hosted Focus:** Includes 34 open-source ERP, double-entry accounting, programmable ledger, cash-flow modeling, and AI-assisted AP/AR automation repositories ranked by live GitHub Stars_Count—empowering finance and engineering teams to deploy transparent, vendor-neutral financial infrastructure without per-seat lock-in.
 
 > ✨ **Contributions are welcome!** [Open a pull request](#-how-to-contribute) to suggest new treasury, cash-flow, or working capital tools.
 
@@ -63,108 +63,108 @@ This repository curates the leading **enterprise SaaS platforms** and **open-sou
 
 ## 💻 Open-Source GitHub Projects
 
-⭐ Sorted by GitHub star count (descending). Each badge links directly to the repository's stargazers page.
+⭐ Sorted by GitHub Stars_Count (descending). Each badge links directly to the repository's stargazers page.
 
-- **[Odoo](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Comprehensive open-source ERP suite with double-entry accounting, multi-bank synchronization, automated reconciliation, accounts receivable/payable, and cash-flow reporting.
 
-- **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Full-featured open-source ERP built on Frappe with multi-currency General Ledger, AR/AP aging, payment reconciliation, bank clearance, and automated cash-flow statements.
 
-- **[Actual Budget](https://github.com/actualbudget/actual)** [![GitHub stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
+- **[Actual Budget](https://github.com/actualbudget/actual)** [![GitHub_Stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
   Local-first, privacy-focused cash-flow and budgeting platform supporting multi-account cash tracking, bank synchronization, scheduled transactions, and liquidity projections.
 
-- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
+- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub_Stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
   Self-hosted double-entry financial manager featuring multi-currency accounts, automated cash-flow rules, bills/liabilities tracking, recurring transactions, and REST APIs.
 
-- **[TigerBeetle](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
+- **[TigerBeetle](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub_Stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
   Mission-critical distributed financial transactions database engineered for high-throughput, strict double-entry accounting, treasury ledgers, and settlement integrity.
 
-- **[Midday](https://github.com/midday-ai/midday)** [![GitHub stars](https://img.shields.io/github/stars/midday-ai/midday?style=social&color=white)](https://github.com/midday-ai/midday/stargazers)  
+- **[Midday](https://github.com/midday-ai/midday)** [![GitHub_Stars](https://img.shields.io/github/stars/midday-ai/midday?style=social&color=white)](https://github.com/midday-ai/midday/stargazers)  
   Open-source business financial OS delivering real-time cash-flow overview, multi-bank reconciliation, invoicing, receipt matching, and an AI financial assistant.
 
-- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub_Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
   Source-available invoicing, receivables collection, recurring billing, vendor bills, and multi-gateway payment platform built with Laravel and Flutter.
 
-- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Free, self-hosted online accounting software for small and mid-sized businesses with cash-flow dashboards, invoicing, vendor payments, multi-currency, and bank feeds.
 
-- **[Crater](https://github.com/crater-invoice-inc/crater)** [![GitHub stars](https://img.shields.io/github/stars/crater-invoice-inc/crater?style=social&color=white)](https://github.com/crater-invoice-inc/crater/stargazers)  
+- **[Crater](https://github.com/crater-invoice-inc/crater)** [![GitHub_Stars](https://img.shields.io/github/stars/crater-invoice-inc/crater?style=social&color=white)](https://github.com/crater-invoice-inc/crater/stargazers)  
   Open-source invoicing and accounts-receivable tracking platform enabling businesses to manage customer invoices, payments, expenses, and recurring billing.
 
-- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub_Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
   Open-source subscription billing, invoicing, and payment orchestration platform with multi-currency ledger support, dunning/collections workflows, and gateway plugins.
 
-- **[GnuCash](https://github.com/Gnucash/gnucash)** [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers)  
+- **[GnuCash](https://github.com/Gnucash/gnucash)** [![GitHub_Stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers)  
   Mature open-source double-entry accounting application with bank/liability/expense accounts, small-business accounting (A/R, A/P, invoicing), QIF/OFX import, scheduled transactions, and reporting; available for Windows, macOS, and Linux.
 
-- **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
+- **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** [![GitHub_Stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
   Independent open-source financial accounting platform with double-entry ledger, cash-flow statements, A/R and A/P management, bank reconciliation, and multi-currency reporting.
 
-- **[Formance Ledger](https://github.com/formancehq/ledger)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
+- **[Formance Ledger](https://github.com/formancehq/ledger)** [![GitHub_Stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
   Programmable open-source core financial ledger for multi-currency treasury routing, escrow accounts, automated money movement, and real-time balance tracking.
 
-- **[iDempiere](https://github.com/idempiere/idempiere)** [![GitHub stars](https://img.shields.io/github/stars/idempiere/idempiere?style=social&color=white)](https://github.com/idempiere/idempiere/stargazers)  
+- **[iDempiere](https://github.com/idempiere/idempiere)** [![GitHub_Stars](https://img.shields.io/github/stars/idempiere/idempiere?style=social&color=white)](https://github.com/idempiere/idempiere/stargazers)  
   Community-powered enterprise open-source ERP and supply chain suite supporting multi-organization accounting, cash journals, bank statement matching, and AR/AP controls.
 
-- **[DCF (Discounted Cash Flow)](https://github.com/halessi/DCF)** [![GitHub stars](https://img.shields.io/github/stars/halessi/DCF?style=social&color=white)](https://github.com/halessi/DCF/stargazers)  
+- **[DCF (Discounted Cash Flow)](https://github.com/halessi/DCF)** [![GitHub_Stars](https://img.shields.io/github/stars/halessi/DCF?style=social&color=white)](https://github.com/halessi/DCF/stargazers)  
   Python Discounted Cash Flow modeling library that automatically pulls financial statements and computes free cash flow projections and DCF valuations.
 
-- **[Frappe Lending](https://github.com/frappe/lending)** [![GitHub stars](https://img.shields.io/github/stars/frappe/lending?style=social&color=white)](https://github.com/frappe/lending/stargazers)  
+- **[Frappe Lending](https://github.com/frappe/lending)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/lending?style=social&color=white)](https://github.com/frappe/lending/stargazers)  
   Open-source lending and working capital credit management module supporting loan origination, repayment schedules, interest accrual, and ERPNext accounting integration.
 
-- **[Aurum](https://github.com/Zproger/Aurum)** [![GitHub stars](https://img.shields.io/github/stars/Zproger/Aurum?style=social&color=white)](https://github.com/Zproger/Aurum/stargazers)  
+- **[Aurum](https://github.com/Zproger/Aurum)** [![GitHub_Stars](https://img.shields.io/github/stars/Zproger/Aurum?style=social&color=white)](https://github.com/Zproger/Aurum/stargazers)  
   Self-hosted financial OS focused on cash-flow visibility, net worth tracking, budgets, and multi-stream income monitoring.
 
-- **[Tryton](https://github.com/tryton/tryton)** [![GitHub stars](https://img.shields.io/github/stars/tryton/tryton?style=social&color=white)](https://github.com/tryton/tryton/stargazers)  
+- **[Tryton](https://github.com/tryton/tryton)** [![GitHub_Stars](https://img.shields.io/github/stars/tryton/tryton?style=social&color=white)](https://github.com/tryton/tryton/stargazers)  
   Modular enterprise open-source business platform featuring double-entry accounting, cash management, SEPA payment generation, bank statement import, and AR/AP workflows.
 
-- **[go-finance](https://github.com/alpeb/go-finance)** [![GitHub stars](https://img.shields.io/github/stars/alpeb/go-finance?style=social&color=white)](https://github.com/alpeb/go-finance/stargazers)  
+- **[go-finance](https://github.com/alpeb/go-finance)** [![GitHub_Stars](https://img.shields.io/github/stars/alpeb/go-finance?style=social&color=white)](https://github.com/alpeb/go-finance/stargazers)  
   Go library providing quantitative financial functions for cash-flow analysis, time value of money, NPV/IRR, interest rate conversions, and bond pricing.
 
-- **[Summit](https://github.com/kugie-app/summit)** [![GitHub stars](https://img.shields.io/github/stars/kugie-app/summit?style=social&color=white)](https://github.com/kugie-app/summit/stargazers)  
+- **[Summit](https://github.com/kugie-app/summit)** [![GitHub_Stars](https://img.shields.io/github/stars/kugie-app/summit?style=social&color=white)](https://github.com/kugie-app/summit/stargazers)  
   Open-source invoicing and finance app for freelancers and agencies built with Next.js and Drizzle ORM; features recurring transactions, P&L reporting, and aging receivables.
 
-- **[webERP](https://github.com/timschofield/webERP)** [![GitHub stars](https://img.shields.io/github/stars/timschofield/webERP?style=social&color=white)](https://github.com/timschofield/webERP/stargazers)  
+- **[webERP](https://github.com/timschofield/webERP)** [![GitHub_Stars](https://img.shields.io/github/stars/timschofield/webERP?style=social&color=white)](https://github.com/timschofield/webERP/stargazers)  
   Complete web-based open-source ERP with accounts receivable, accounts payable, bank reconciliation, and cash management modules for small to mid-sized businesses.
 
-- **[dubbl](https://github.com/dubbl-org/dubbl)** [![GitHub stars](https://img.shields.io/github/stars/dubbl-org/dubbl?style=social&color=white)](https://github.com/dubbl-org/dubbl/stargazers)  
+- **[dubbl](https://github.com/dubbl-org/dubbl)** [![GitHub_Stars](https://img.shields.io/github/stars/dubbl-org/dubbl?style=social&color=white)](https://github.com/dubbl-org/dubbl/stargazers)  
   Full-featured open-source alternative to Xero and QuickBooks with double-entry bookkeeping, invoicing, bills, banking reconciliation, multi-currency, audit trail, 25+ financial reports, and an MCP server; Apache 2.0 licensed.
 
-- **[Arc Fintech (Multi-Chain Treasury)](https://github.com/circlefin/arc-fintech)** [![GitHub stars](https://img.shields.io/github/stars/circlefin/arc-fintech?style=social&color=white)](https://github.com/circlefin/arc-fintech/stargazers)  
+- **[Arc Fintech (Multi-Chain Treasury)](https://github.com/circlefin/arc-fintech)** [![GitHub_Stars](https://img.shields.io/github/stars/circlefin/arc-fintech?style=social&color=white)](https://github.com/circlefin/arc-fintech/stargazers)  
   Reference multi-chain treasury management application by Circle demonstrating cross-chain liquidity positioning and programmable stablecoin settlement.
 
-- **[PHP Ledger](https://github.com/phpledger/phpledger)** [![GitHub stars](https://img.shields.io/github/stars/phpledger/phpledger?style=social&color=white)](https://github.com/phpledger/phpledger/stargazers)  
+- **[PHP Ledger](https://github.com/phpledger/phpledger)** [![GitHub_Stars](https://img.shields.io/github/stars/phpledger/phpledger?style=social&color=white)](https://github.com/phpledger/phpledger/stargazers)  
   Self-hostable accounting software for small businesses with receivables, payables, cash and bank account tracking, projected cash balance visibility, trial balance, P&L, and balance sheet; PHP 8.2+ with MySQL/MariaDB; AGPL-3.0 licensed.
 
-- **[Finova](https://github.com/mehmetmasa/finova)** [![GitHub stars](https://img.shields.io/github/stars/mehmetmasa/finova?style=social&color=white)](https://github.com/mehmetmasa/finova/stargazers)  
+- **[Finova](https://github.com/mehmetmasa/finova)** [![GitHub_Stars](https://img.shields.io/github/stars/mehmetmasa/finova?style=social&color=white)](https://github.com/mehmetmasa/finova/stargazers)  
   Open-source AI-powered financial management platform built with Laravel featuring multi-currency tracking, debt management, CRM, and real-time cash analytics.
 
-- **[ClearLedger-AP](https://github.com/cdsaidev/ClearLedger-AP)** [![GitHub stars](https://img.shields.io/github/stars/cdsaidev/ClearLedger-AP?style=social&color=white)](https://github.com/cdsaidev/ClearLedger-AP/stargazers)  
+- **[ClearLedger-AP](https://github.com/cdsaidev/ClearLedger-AP)** [![GitHub_Stars](https://img.shields.io/github/stars/cdsaidev/ClearLedger-AP?style=social&color=white)](https://github.com/cdsaidev/ClearLedger-AP/stargazers)  
   Accounts-payable automation platform that ingests vendor PDF invoices via a LangChain multi-agent pipeline and stores structured AP records in SQLite/S3.
 
-- **[PyCaMa](https://github.com/PacoSalas/PyCaMa)** [![GitHub stars](https://img.shields.io/github/stars/PacoSalas/PyCaMa?style=social&color=white)](https://github.com/PacoSalas/PyCaMa/stargazers)  
+- **[PyCaMa](https://github.com/PacoSalas/PyCaMa)** [![GitHub_Stars](https://img.shields.io/github/stars/PacoSalas/PyCaMa?style=social&color=white)](https://github.com/PacoSalas/PyCaMa/stargazers)  
   Python library for multi-objective corporate cash management and short-term liquidity optimization modeling.
 
-- **[Kuber Recon](https://github.com/Pranjulchaurasiya/kuber-recon)** [![GitHub stars](https://img.shields.io/github/stars/Pranjulchaurasiya/kuber-recon?style=social&color=white)](https://github.com/Pranjulchaurasiya/kuber-recon/stargazers)  
+- **[Kuber Recon](https://github.com/Pranjulchaurasiya/kuber-recon)** [![GitHub_Stars](https://img.shields.io/github/stars/Pranjulchaurasiya/kuber-recon?style=social&color=white)](https://github.com/Pranjulchaurasiya/kuber-recon/stargazers)  
   Autonomous finance controller and settlement reconciliation engine combining subset-sum matching, cryptographic escrow gating, and working capital nodal sweeps.
 
-- **[BrassLedger](https://github.com/rhamenator/BrassLedger)** [![GitHub stars](https://img.shields.io/github/stars/rhamenator/BrassLedger?style=social&color=white)](https://github.com/rhamenator/BrassLedger/stargazers)  
+- **[BrassLedger](https://github.com/rhamenator/BrassLedger)** [![GitHub_Stars](https://img.shields.io/github/stars/rhamenator/BrassLedger?style=social&color=white)](https://github.com/rhamenator/BrassLedger/stargazers)  
   Open-source cross-platform accounting and business management system with general ledger, receivables, payables, payroll, and reporting (currently in pre-release development).
 
-- **[ftern](https://github.com/arsalanpardesi/ftern)** [![GitHub stars](https://img.shields.io/github/stars/arsalanpardesi/ftern?style=social&color=white)](https://github.com/arsalanpardesi/ftern/stargazers)  
+- **[ftern](https://github.com/arsalanpardesi/ftern)** [![GitHub_Stars](https://img.shields.io/github/stars/arsalanpardesi/ftern?style=social&color=white)](https://github.com/arsalanpardesi/ftern/stargazers)  
   Open finance engine for FP&A with dimensional driver models, double-entry ledger, three-statement plans (P&L, balance sheet, cash flow), 27 financial operators including cash forecasting and debt schedules, and DuckDB local storage.
 
-- **[Ledgerloop](https://github.com/DylanMerigaud/ledgerloop)** [![GitHub stars](https://img.shields.io/github/stars/DylanMerigaud/ledgerloop?style=social&color=white)](https://github.com/DylanMerigaud/ledgerloop/stargazers)  
+- **[Ledgerloop](https://github.com/DylanMerigaud/ledgerloop)** [![GitHub_Stars](https://img.shields.io/github/stars/DylanMerigaud/ledgerloop?style=social&color=white)](https://github.com/DylanMerigaud/ledgerloop/stargazers)  
   Open-source procure-to-pay workflow with deterministic invoice matching against purchase orders, human-gated approvals, and AI reserved strictly for PDF extraction.
 
-- **[Treasury for Claude Code (Enterprise DNA)](https://github.com/Enterprise-DNA-OS/treasury-for-claude-code)** [![GitHub stars](https://img.shields.io/github/stars/Enterprise-DNA-OS/treasury-for-claude-code?style=social&color=white)](https://github.com/Enterprise-DNA-OS/treasury-for-claude-code/stargazers)  
+- **[Treasury for Claude Code (Enterprise DNA)](https://github.com/Enterprise-DNA-OS/treasury-for-claude-code)** [![GitHub_Stars](https://img.shields.io/github/stars/Enterprise-DNA-OS/treasury-for-claude-code?style=social&color=white)](https://github.com/Enterprise-DNA-OS/treasury-for-claude-code/stargazers)  
   Open-source treasury system built as a PostgreSQL database with Claude Code agent commands; performs weekly treasury operations (cash positioning, 13-week forecasting, FX cover, facilities, counterparties) for multi-entity, multi-currency groups.
 
-- **[Ledgic](https://github.com/alihdrndm/ledgic)** [![GitHub stars](https://img.shields.io/github/stars/alihdrndm/ledgic?style=social&color=white)](https://github.com/alihdrndm/ledgic/stargazers)  
+- **[Ledgic](https://github.com/alihdrndm/ledgic)** [![GitHub_Stars](https://img.shields.io/github/stars/alihdrndm/ledgic?style=social&color=white)](https://github.com/alihdrndm/ledgic/stargazers)  
   Open-source accounts-payable automation with AI invoice extraction, three-way matching, fraud screening, touchless QuickBooks/NetSuite posting, RAG copilot, and MCP server; Next.js + FastAPI + Supabase.
 
-- **[Trade Vault](https://github.com/MAVUNDL/Trade-Vault-Banking-System)** [![GitHub stars](https://img.shields.io/github/stars/MAVUNDL/Trade-Vault-Banking-System?style=social&color=white)](https://github.com/MAVUNDL/Trade-Vault-Banking-System/stargazers)  
+- **[Trade Vault](https://github.com/MAVUNDL/Trade-Vault-Banking-System)** [![GitHub_Stars](https://img.shields.io/github/stars/MAVUNDL/Trade-Vault-Banking-System?style=social&color=white)](https://github.com/MAVUNDL/Trade-Vault-Banking-System/stargazers)  
   P2P supply chain finance platform with shadow ledger pattern where investors fund corporate shipments in real-time; features double-entry accounting, atomic transactions, JWT security, and Next.js dashboard.
 
 🧰 **Frameworks for building custom systems**: Combine **ERPNext**, **Odoo**, or **Bigcapital** for full-stack AR/AP and general ledger workflows, **TigerBeetle** or **Formance Ledger** for high-throughput programmable treasury ledgers, **Treasury for Claude Code** for agent-driven 13-week cash forecasting on PostgreSQL, **ftern** for driver-based three-statement modeling, **Trade Vault** for shadow-ledger supply chain finance, and **Ledgerloop** or **Ledgic** for deterministic AP automation.
